@@ -1,0 +1,367 @@
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    min-height: 100vh;
+    padding: 30px 15px;
+
+    background: linear-gradient(
+        135deg,
+        #fce4ec,
+        #e8def8,
+        #dceeff
+    );
+
+    color: #62566f;
+}
+
+/* CONTAINER */
+
+.container {
+    max-width: 850px;
+    width: 100%;
+    margin: auto;
+    padding: 35px;
+
+    background: #ffffff;
+    border-radius: 25px;
+
+    box-shadow: 0 12px 35px rgba(130, 100, 150, 0.15);
+
+    animation: aparecer 0.6s ease;
+}
+
+/* CABEÇALHO */
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    color: #9275b3;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #a99bb5;
+    font-size: 15px;
+}
+
+/* RESUMO */
+
+.resumo {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.card {
+    padding: 20px 12px;
+    text-align: center;
+
+    background: #f7f1fc;
+    border: 1px solid #eee3f8;
+    border-radius: 16px;
+
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+}
+
+.card span {
+    font-size: 27px;
+}
+
+.card p {
+    color: #9b8ba9;
+    font-size: 14px;
+    margin: 8px 0;
+}
+
+.card h2 {
+    color: #9676b5;
+    font-size: 25px;
+}
+
+.arrecadacao {
+    background: #edf8f1;
+    border-color: #d8eee0;
+}
+
+.arrecadacao h2 {
+    color: #70a98b;
+}
+
+/* FORMULÁRIOS */
+
+.formulario {
+    padding: 25px;
+    margin-bottom: 25px;
+
+    background: #faf6ff;
+    border: 1px solid #eee3f8;
+    border-radius: 18px;
+}
+
+.formulario h2,
+.veiculos h2,
+.resultado h2 {
+    color: #9475b4;
+    font-size: 21px;
+    margin-bottom: 20px;
+}
+
+/* LABELS */
+
+label {
+    display: block;
+    margin: 12px 0 8px;
+
+    color: #806b91;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* CAMPOS */
+
+input,
+select {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 12px;
+
+    border: 2px solid #eadff2;
+    border-radius: 11px;
+
+    background: white;
+    color: #62566f;
+
+    font-size: 15px;
+    outline: none;
+
+    transition: 0.3s;
+}
+
+input:focus,
+select:focus {
+    border-color: #b99bd7;
+
+    box-shadow: 0 0 0 3px rgba(185, 155, 215, 0.15);
+}
+
+input::placeholder {
+    color: #b8adbf;
+}
+
+/* BOTÕES */
+
+button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 8px;
+
+    border: none;
+    border-radius: 11px;
+
+    background: linear-gradient(
+        135deg,
+        #c9a9e8,
+        #a9a7e5
+    );
+
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+
+    box-shadow: 0 6px 15px rgba(150, 120, 190, 0.25);
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+/* VEÍCULOS ESTACIONADOS */
+
+.veiculos {
+    margin-bottom: 25px;
+}
+
+.veiculos h2 {
+    margin-bottom: 18px;
+}
+
+.veiculo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+
+    padding: 17px;
+    margin-bottom: 10px;
+
+    background: #fcfaff;
+    border: 1px solid #eee5f5;
+    border-radius: 13px;
+
+    animation: aparecer 0.4s ease;
+}
+
+.veiculo-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+}
+
+.veiculo-icone {
+    font-size: 27px;
+}
+
+.veiculo-info p {
+    color: #9275b3;
+    font-weight: bold;
+    overflow-wrap: anywhere;
+}
+
+.veiculo-info small {
+    display: block;
+    margin-top: 5px;
+    color: #a99bb5;
+}
+
+.status {
+    padding: 7px 12px;
+
+    border-radius: 20px;
+
+    background: #e3f4e9;
+    color: #70a98b;
+
+    font-size: 12px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+/* FORMULÁRIO DE SAÍDA */
+
+.saida {
+    background: #f0f6ff;
+    border-color: #dce8fa;
+}
+
+/* LISTA VAZIA */
+
+.vazio {
+    text-align: center;
+    padding: 25px;
+
+    background: #faf7fd;
+    border-radius: 12px;
+
+    color: #b4a5c1;
+}
+
+/* RESULTADO */
+
+.resultado {
+    padding: 25px;
+    margin-top: 20px;
+
+    background: #edf8f1;
+    border: 1px solid #d8eee0;
+    border-left: 5px solid #86c5a1;
+
+    border-radius: 15px;
+
+    animation: aparecer 0.4s ease;
+}
+
+.resultado h2 {
+    color: #70a98b;
+}
+
+.resultado p {
+    color: #668a75;
+    line-height: 1.9;
+    font-size: 15px;
+}
+
+/* ESCONDER */
+
+.esconder {
+    display: none !important;
+}
+
+/* ANIMAÇÃO */
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 550px) {
+
+    .container {
+        padding: 22px 16px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    .resumo {
+        gap: 9px;
+    }
+
+    .card {
+        padding: 15px 7px;
+    }
+
+    .card p {
+        font-size: 12px;
+    }
+
+    .card h2 {
+        font-size: 21px;
+    }
+
+    .formulario {
+        padding: 18px;
+    }
+
+    .veiculo {
+        align-items: flex-start;
+    }
+
+    .status {
+        font-size: 10px;
+    }
+}

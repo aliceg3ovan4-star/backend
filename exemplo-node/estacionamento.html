@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sistema de Estacionamento</title>
+
+    <link rel="stylesheet" href="styleee.css">
+    <script src="scripttt.js" defer></script>
+</head>
+
+<body>
+
+    <main class="container">
+
+        <header>
+            <h1>🚗 Estacionamento</h1>
+            <p>Sistema de controle de vagas e pagamentos</p>
+        </header>
+
+        <!-- RESUMO DO ESTACIONAMENTO -->
+
+        <section class="resumo">
+
+            <div class="card">
+                <span>🅿️</span>
+                <p>Total de vagas</p>
+                <h2 id="totalVagas">20</h2>
+            </div>
+
+            <div class="card">
+                <span>🚘</span>
+                <p>Vagas ocupadas</p>
+                <h2 id="ocupadas">0</h2>
+            </div>
+
+            <div class="card">
+                <span>✅</span>
+                <p>Vagas livres</p>
+                <h2 id="disponiveis">20</h2>
+            </div>
+
+            <div class="card arrecadacao">
+                <span>💰</span>
+                <p>Total arrecadado</p>
+                <h2 id="arrecadacao">R$ 0,00</h2>
+            </div>
+
+        </section>
+
+        <!-- CADASTRO DE ENTRADA -->
+
+        <section class="formulario">
+
+            <h2>📥 Entrada de veículo</h2>
+
+            <label for="placa">Placa do veículo:</label>
+
+            <input
+                type="text"
+                id="placa"
+                placeholder="Ex: ABC-1234"
+                maxlength="10"
+            >
+
+            <label for="tipo">Tipo de veículo:</label>
+
+            <select id="tipo">
+
+                <option value="">Selecione o veículo</option>
+                <option value="carro">🚗 Carro</option>
+                <option value="moto">🏍️ Moto</option>
+                <option value="caminhao">🚚 Caminhão</option>
+
+            </select>
+
+            <button onclick="registrarEntrada()">
+                + Registrar entrada
+            </button>
+
+        </section>
+
+        <!-- VEÍCULOS ESTACIONADOS -->
+
+        <section class="veiculos">
+
+            <h2>🚘 Veículos estacionados</h2>
+
+            <div id="listaVeiculos">
+
+                <p class="vazio">
+                    Nenhum veículo estacionado.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- REGISTRO DE SAÍDA -->
+
+        <section class="formulario saida">
+
+            <h2>📤 Registrar saída</h2>
+
+            <label for="veiculoSaida">
+                Selecione o veículo:
+            </label>
+
+            <select id="veiculoSaida">
+
+                <option value="">Nenhum veículo disponível</option>
+
+            </select>
+
+            <label for="tempo">
+                Tempo de permanência (em horas):
+            </label>
+
+            <input
+                type="number"
+                id="tempo"
+                placeholder="Ex: 2 ou 3.5"
+                min="0.01"
+                step="0.01"
+            >
+
+            <button onclick="registrarSaida()">
+                Calcular valor e finalizar saída
+            </button>
+
+        </section>
+
+        <!-- VALORES -->
+
+        <section id="resultado" class="resultado esconder">
+
+            <h2>🧾 Comprovante de pagamento</h2>
+
+            <p id="dadosPagamento"></p>
+
+        </section>
+
+    </main>
+
+</body>
+</html>

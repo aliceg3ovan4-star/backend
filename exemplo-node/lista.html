@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Lista de Compras</title>
+
+    <link rel="stylesheet" href="stylee.css">
+    <script src="scriptt.js" defer></script>
+</head>
+
+<body>
+
+    <main class="container">
+
+        <header>
+            <h1>🛒 Lista de Compras</h1>
+            <p>Organize suas compras de maneira fácil!</p>
+        </header>
+
+        <!-- FORMULÁRIO -->
+        <section class="cadastro">
+
+            <h2>Adicionar produto</h2>
+
+            <input
+                type="text"
+                id="produto"
+                placeholder="Digite o nome do produto..."
+            >
+
+            <button onclick="adicionarProduto()">
+                + Adicionar produto
+            </button>
+
+        </section>
+
+        <!-- RESUMO -->
+        <section class="resumo">
+
+            <div class="card">
+                <span>📦</span>
+                <p>Total de produtos</p>
+                <h2 id="total">0</h2>
+            </div>
+
+            <div class="card">
+                <span>✅</span>
+                <p>Comprados</p>
+                <h2 id="comprados">0</h2>
+            </div>
+
+            <div class="card">
+                <span>📝</span>
+                <p>Pendentes</p>
+                <h2 id="pendentes">0</h2>
+            </div>
+
+        </section>
+
+        <!-- LISTAS POR CATEGORIA -->
+        <section class="lista">
+
+            <h2>Minha lista de compras</h2>
+
+            <div id="listaProdutos">
+
+                <p class="vazio">
+                    Sua lista está vazia. Adicione um produto!
+                </p>
+
+            </div>
+
+        </section>
+
+        <button id="limparLista" onclick="limparLista()">
+            🗑️ Limpar lista
+        </button>
+
+    </main>
+
+</body>
+</html>

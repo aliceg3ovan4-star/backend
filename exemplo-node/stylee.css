@@ -1,0 +1,355 @@
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    min-height: 100vh;
+    padding: 30px 15px;
+
+    background: linear-gradient(
+        135deg,
+        #fce4ec,
+        #e8def8,
+        #dceeff
+    );
+
+    color: #62566f;
+}
+
+/* CONTAINER */
+
+.container {
+    max-width: 750px;
+    width: 100%;
+    margin: auto;
+    padding: 35px;
+
+    background: #ffffff;
+    border-radius: 25px;
+
+    box-shadow: 0 12px 35px rgba(130, 100, 150, 0.15);
+
+    animation: aparecer 0.6s ease;
+}
+
+/* CABEÇALHO */
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    color: #9878b7;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #a99bb5;
+}
+
+/* FORMULÁRIO */
+
+.cadastro {
+    padding: 25px;
+    background: #faf6ff;
+
+    border: 1px solid #eee3f8;
+    border-radius: 18px;
+}
+
+.cadastro h2,
+.lista h2 {
+    color: #9475b4;
+    margin-bottom: 20px;
+    font-size: 21px;
+}
+
+/* CAMPO DE TEXTO */
+
+input[type="text"] {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 15px;
+
+    border: 2px solid #eadff2;
+    border-radius: 11px;
+
+    background: white;
+    color: #62566f;
+
+    font-size: 15px;
+    outline: none;
+
+    transition: 0.3s;
+}
+
+input[type="text"]:focus {
+    border-color: #b99bd7;
+    box-shadow: 0 0 0 3px rgba(185, 155, 215, 0.15);
+}
+
+input::placeholder {
+    color: #b8adbf;
+}
+
+/* BOTÕES */
+
+button {
+    border: none;
+    border-radius: 11px;
+    padding: 13px 18px;
+
+    background: linear-gradient(
+        135deg,
+        #c9a9e8,
+        #a9a7e5
+    );
+
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(150, 120, 190, 0.25);
+}
+
+.cadastro button {
+    width: 100%;
+}
+
+/* RESUMO */
+
+.resumo {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+
+    margin: 25px 0;
+}
+
+.card {
+    padding: 18px 10px;
+    text-align: center;
+
+    background: #f7f1fc;
+    border: 1px solid #eee3f8;
+    border-radius: 15px;
+}
+
+.card span {
+    font-size: 25px;
+}
+
+.card p {
+    font-size: 13px;
+    margin: 8px 0;
+    color: #9b8ba9;
+}
+
+.card h2 {
+    color: #9676b5;
+    font-size: 25px;
+}
+
+/* LISTA */
+
+.lista {
+    margin-top: 30px;
+}
+
+/* CATEGORIAS */
+
+.categoria {
+    margin-bottom: 20px;
+    padding: 18px;
+
+    background: #fcfaff;
+    border: 1px solid #eee5f5;
+    border-radius: 15px;
+
+    animation: aparecer 0.4s ease;
+}
+
+.categoria h3 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    color: #9878b7;
+    font-size: 17px;
+
+    margin-bottom: 12px;
+    padding-bottom: 12px;
+
+    border-bottom: 1px solid #eee3f8;
+}
+
+/* QUANTIDADE POR CATEGORIA */
+
+.quantidade {
+    background: #eee3f8;
+    color: #9878b7;
+
+    padding: 5px 11px;
+    border-radius: 20px;
+
+    font-size: 12px;
+}
+
+/* ITENS */
+
+.item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+
+    padding: 12px;
+    margin-top: 8px;
+
+    background: white;
+    border: 1px solid #f0eaf5;
+    border-radius: 10px;
+
+    transition: 0.3s;
+}
+
+.item:hover {
+    background: #faf6ff;
+}
+
+.item-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+}
+
+.item-info span {
+    overflow-wrap: anywhere;
+}
+
+/* CHECKBOX */
+
+.item input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    margin: 0;
+
+    accent-color: #a88bc9;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+/* PRODUTO COMPRADO */
+
+.comprado {
+    text-decoration: line-through;
+    color: #b9adbf;
+}
+
+/* BOTÃO EXCLUIR */
+
+.item button {
+    padding: 8px 11px;
+
+    background: #f7dce5;
+    color: #ad718c;
+
+    font-size: 13px;
+    flex-shrink: 0;
+}
+
+.item button:hover {
+    background: #f1c5d6;
+}
+
+/* LISTA VAZIA */
+
+.vazio {
+    text-align: center;
+    padding: 30px 10px;
+
+    color: #b4a5c1;
+    background: #faf7fd;
+
+    border-radius: 12px;
+}
+
+/* BOTÃO LIMPAR LISTA */
+
+#limparLista {
+    width: 100%;
+    margin-top: 15px;
+
+    background: linear-gradient(
+        135deg,
+        #eeb9c9,
+        #d99eb5
+    );
+}
+
+/* ANIMAÇÃO */
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 550px) {
+
+    .container {
+        padding: 22px 16px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    .resumo {
+        gap: 8px;
+    }
+
+    .card {
+        padding: 13px 5px;
+    }
+
+    .card p {
+        font-size: 11px;
+    }
+
+    .card h2 {
+        font-size: 21px;
+    }
+
+    .item {
+        padding: 10px 8px;
+    }
+
+    .item button {
+        font-size: 12px;
+        padding: 8px;
+    }
+}
